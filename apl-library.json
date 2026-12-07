@@ -1,0 +1,20 @@
+{
+  "name": "sqeleton",
+  "package": "sqeleton",
+  "version": "1.0.0",
+  "title": "مكتبة sqeleton — مكتبة sqeleton للغة APL للغة APL",
+  "description": "مكتبة sqeleton للغة APL. كلمات عربية للغة APL تلف حزمة sqeleton.",
+  "entry": "sqeleton_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sqeleton"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sqeleton"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sqeleton"
+}
